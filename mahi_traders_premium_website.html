@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="माही ट्रेडर्स — बीज, उर्वरक, कृषि उत्पाद और कृषि उपकरण। किसानों की पहली पसंद।">
+<title>माही ट्रेडर्स | किसानों की पहली पसंद</title>
+<style>
+:root{--g:#0b5d2a;--g2:#16833c;--l:#eaf7ed;--y:#d9f36b;--ink:#16351e;--muted:#64756a;--white:#fff;--shadow:0 12px 35px #16401f18}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Arial,"Noto Sans Devanagari",sans-serif;background:#f7fbf7;color:var(--ink);line-height:1.6}
+a{text-decoration:none}.top{background:#063b1a;color:#dff4e3;text-align:center;padding:7px;font-size:13px}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e3eee5}
+.nav{max-width:1160px;margin:auto;padding:13px 20px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--g);font-weight:900;font-size:21px;white-space:nowrap}
+.brandmark{width:43px;height:43px;border-radius:13px;background:var(--g);display:grid;place-items:center;color:#fff;font-size:24px}
+.brand small{display:block;font-size:10px;color:#6b786f;font-weight:600}
+nav{margin-left:auto;display:flex;gap:20px}nav a{color:#29452f;font-weight:700;font-size:14px}
+.search{display:flex;background:#f0f6f1;border-radius:12px;padding:5px 8px}.search input{border:0;outline:0;background:transparent;width:145px;padding:7px}
+.cart{border:0;background:var(--g);color:#fff;border-radius:11px;padding:10px 13px;font-weight:800;cursor:pointer}
+.hero{background:linear-gradient(125deg,#073f1b,#16833c);color:#fff}
+.hero-inner{max-width:1160px;margin:auto;padding:72px 20px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--y);color:#173d20;padding:7px 13px;border-radius:30px;font-weight:800;margin-bottom:15px}
+h1{font-size:clamp(2.3rem,6vw,4.7rem);line-height:1.06;margin-bottom:18px;letter-spacing:-1px}
+.hero p{font-size:18px;max-width:680px;color:#e7f7ea}
+.btn{display:inline-block;padding:12px 18px;border-radius:11px;font-weight:800;margin-top:24px}.primary{background:var(--y);color:#173d20}.outline{border:1px solid #fff;color:#fff;margin-left:8px}
+.hero-art{min-height:300px;border-radius:28px;background:#ffffff13;border:1px solid #ffffff2e;display:grid;place-items:center;font-size:10rem;box-shadow:inset 0 0 70px #fff1}
+section{max-width:1160px;margin:auto;padding:65px 20px}.heading{text-align:center;margin-bottom:35px}.heading h2{font-size:32px;color:var(--g)}.heading p{color:var(--muted)}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:24px}.filter{border:1px solid #d7e5da;background:#fff;padding:8px 13px;border-radius:25px;cursor:pointer;font-weight:700;color:#31513a}.filter.active{background:var(--g);color:#fff}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#fff;border:1px solid #e3eee5;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:.2s}.product:hover{transform:translateY(-3px)}
+.pic{height:190px;background:linear-gradient(135deg,#e6f5e8,#f8fcf8);display:grid;place-items:center;font-size:6rem}.info{padding:18px}.cat{font-size:12px;color:var(--g2);font-weight:800}.product h3{margin:4px 0}.product p{font-size:14px;color:var(--muted)}.row{display:flex;align-items:center;justify-content:space-between;margin-top:13px}.price{font-size:18px;font-weight:900;color:var(--g)}.add{border:0;background:var(--g);color:#fff;padding:9px 12px;border-radius:9px;font-weight:800;cursor:pointer}
+.features{background:var(--l);max-width:none}.features-inner{max-width:1160px;margin:auto;padding:60px 20px}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.feature{background:#fff;padding:22px;border-radius:16px;text-align:center}.feature b{display:block;margin:7px 0}.feature span{font-size:2rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-box{background:linear-gradient(135deg,#0b5d2a,#16833c);color:#fff;border-radius:24px;padding:35px}.about-box .big{font-size:5rem}.list{margin-top:18px}.list li{list-style:none;margin:9px 0}.list li:before{content:"✓";color:#bde95c;font-weight:900;margin-right:9px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-box{padding:30px;border-radius:20px;background:#fff;border:1px solid #e0ece3;box-shadow:var(--shadow)}.contact-box h3{color:var(--g)}.wa{background:#16833c;color:#fff;display:inline-block;padding:12px 17px;border-radius:10px;font-weight:800;margin-top:14px}
+footer{background:#073018;color:#d8eadb;text-align:center;padding:27px 20px}.float{position:fixed;right:18px;bottom:18px;background:#16833c;color:#fff;padding:13px 16px;border-radius:50px;font-weight:900;box-shadow:0 8px 25px #0003;z-index:40}
+.empty{display:none;text-align:center;padding:35px;color:var(--muted)}
+@media(max-width:850px){nav{display:none}.search{margin-left:auto}.hero-inner,.about,.contact{grid-template-columns:1fr}.hero-art{display:none}.products{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.nav{gap:8px}.search{display:none}.products{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr}section{padding:48px 16px}.hero-inner{padding:55px 16px}h1{font-size:2.7rem}.outline{margin-left:0}.brand{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="top">🌾 माही ट्रेडर्स — किसानों की पहली पसंद | बीज • खाद • कृषि उत्पाद</div>
+<header><div class="nav">
+<a class="brand" href="#home"><span class="brandmark">🌾</span><span>माही ट्रेडर्स<small>किसानों की पहली पसंद</small></span></a>
+<nav><a href="#home">होम</a><a href="#products">उत्पाद</a><a href="#about">हमारे बारे में</a><a href="#contact">संपर्क</a></nav>
+<div class="search"><span>🔎</span><input id="search" placeholder="उत्पाद खोजें..."></div>
+<button class="cart" onclick="showCart()">🛒 <span id="count">0</span></button>
+</div></header>
+
+<main id="home">
+<div class="hero"><div class="hero-inner">
+<div><span class="tag">🌱 भरोसेमंद कृषि समाधान</span><h1>खेती के लिए सही सामान, सही भरोसा।</h1>
+<p>माही ट्रेडर्स पर बीज, उर्वरक, फसल सुरक्षा उत्पाद, जैव उर्वरक और कृषि उपकरणों की सुविधा। अपनी जरूरत का उत्पाद चुनें और सीधे WhatsApp पर पूछताछ करें।</p>
+<a class="btn primary" href="#products">उत्पाद देखें</a><a class="btn outline" href="#contact">संपर्क करें</a></div>
+<div class="hero-art">🌾</div>
+</div></div>
+
+<section id="products"><div class="heading"><h2>हमारे लोकप्रिय उत्पाद</h2><p>नीचे से श्रेणी चुनें या ऊपर search करके उत्पाद खोजें।</p></div>
+<div class="filters">
+<button class="filter active" data-cat="all">सभी</button><button class="filter" data-cat="seed">बीज</button><button class="filter" data-cat="fert">उर्वरक</button><button class="filter" data-cat="protect">फसल सुरक्षा</button><button class="filter" data-cat="tools">कृषि उपकरण</button>
+</div>
+<div class="products" id="productGrid">
+<article class="product" data-cat="seed" data-name="हाइब्रिड बीज"><div class="pic">🌱</div><div class="info"><span class="cat">बीज</span><h3>Hybrid Seeds</h3><p>विभिन्न फसलों के लिए हाइब्रिड बीज।</p><div class="row"><span class="price">कीमत पूछें</span><button class="add" onclick="enquire('Hybrid Seeds')">पूछताछ</button></div></div></article>
+<article class="product" data-cat="seed" data-name="सब्जी बीज"><div class="pic">🥬</div><div class="info"><span class="cat">बीज</span><h3>Vegetable Seeds</h3><p>विभिन्न सब्जियों के बीज उपलब्धता के अनुसार।</p><div class="row"><span class="price">कीमत पूछें</span><button class="add" onclick="enquire('Vegetable Seeds')">पूछताछ</button></div></div></article>
+<article class="product" data-cat="fert" data-name="उर्वरक खाद fertilizer"><div class="pic">🌿</div><div class="info"><span class="cat">उर्वरक</span><h3>Fertilizers</h3><p>फसल की पोषण जरूरतों के लिए उर्वरक।</p><div class="row"><span class="price">कीमत पूछें</span><button class="add" onclick="enquire('Fertilizers')">पूछताछ</button></div></div></article>
+<article class="product" data-cat="protect" data-name="कीटनाशक pesticide insecticide"><div class="pic">🛡️</div><div class="info"><span class="cat">फसल सुरक्षा</span><h3>Pesticides & Insecticides</h3><p>कृषि उपयोग के फसल सुरक्षा उत्पाद।</p><div class="row"><span class="price">कीमत पूछें</span><button class="add" onclick="enquire('Pesticides & Insecticides')">पूछताछ</button></div></div></article>
+<article class="product" data-cat="fert" data-name="जैव उर्वरक bio fertilizer"><div class="pic">🍃</div><div class="info"><span class="cat">उर्वरक</span><h3>Bio Fertilizer</h3><p>जैव आधारित उर्वरक विकल्प।</p><div class="row"><span class="price">कीमत पूछें</span><button class="add" onclick="enquire('Bio Fertilizer')">पूछताछ</button></div></div></article>
+<article class="product" data-cat="tools" data-name="कृषि उपकरण tools"><div class="pic">🧰</div><div class="info"><span class="cat">उपकरण</span><h3>Agricultural Tools</h3><p>कृषि कार्यों के लिए उपयोगी उपकरण।</p><div class="row"><span class="price">कीमत पूछें</span><button class="add" onclick="enquire('Agricultural Tools')">पूछताछ</button></div></div></article>
+</div><div class="empty" id="empty">कोई उत्पाद नहीं मिला।</div></section>
+
+<div class="features"><div class="features-inner"><div class="heading"><h2>माही ट्रेडर्स क्यों?</h2><p>किसानों की जरूरत को प्राथमिकता देने की कोशिश।</p></div><div class="feature-grid">
+<div class="feature"><span>🌱</span><b>विविध उत्पाद</b><small>खेती की अलग-अलग जरूरतों के लिए</small></div>
+<div class="feature"><span>🤝</span><b>भरोसेमंद सेवा</b><small>जानकारी और पूछताछ में सहयोग</small></div>
+<div class="feature"><span>📦</span><b>उत्पाद उपलब्धता</b><small>स्टॉक के लिए सीधे संपर्क करें</small></div>
+<div class="feature"><span>💬</span><b>WhatsApp Enquiry</b><small>जल्दी जानकारी पाने का आसान तरीका</small></div>
+</div></div></div>
+
+<section id="about"><div class="about">
+<div><div class="heading" style="text-align:left;margin-bottom:12px"><h2>माही ट्रेडर्स के बारे में</h2></div>
+<p>माही ट्रेडर्स किसानों की कृषि जरूरतों के लिए विभिन्न कृषि उत्पाद उपलब्ध कराने वाला स्थानीय व्यवसाय है। हमारा उद्देश्य किसानों को उपयोगी उत्पादों और बेहतर सेवा के साथ सहयोग देना है।</p>
+<ul class="list"><li>Hybrid & Vegetable Seeds</li><li>Fertilizers & Bio Fertilizer</li><li>Pesticides & Insecticides</li><li>Agricultural Tools & अन्य उत्पाद</li></ul></div>
+<div class="about-box"><div class="big">👨‍🌾</div><h2>किसानों की पहली पसंद</h2><p>सही उत्पाद की जानकारी और उपलब्धता के लिए हमसे सीधे संपर्क करें।</p></div>
+</div></section>
+
+<section id="contact"><div class="heading"><h2>संपर्क करें</h2><p>उत्पाद की कीमत, उपलब्धता या जानकारी के लिए पूछताछ करें।</p></div>
+<div class="contact">
+<div class="contact-box"><h3>📍 दुकान का पता</h3><p>At Lakhni, Mahishi, Saharsa<br>852201, Bihar</p><a class="wa" href="https://www.google.com/maps/search/?api=1&query=At+Lakhni+Mahishi+Saharsa+Bihar+852201" target="_blank">📍 रास्ता देखें</a></div>
+<div class="contact-box"><h3>📞 फोन / WhatsApp</h3><p>8271605047</p><a class="wa" href="https://wa.me/918271605047?text=Namaste%20Mahi%20Traders%2C%20mujhe%20aapke%20products%20ke%20baare%20mein%20jankari%20chahiye." target="_blank">💬 WhatsApp पर पूछें</a></div>
+</div></section>
+</main>
+
+<a class="float" href="https://wa.me/918271605047?text=Namaste%20Mahi%20Traders%2C%20mujhe%20product%20ki%20jankari%20chahiye." target="_blank">💬 WhatsApp</a>
+<footer>© 2026 माही ट्रेडर्स • किसानों की पहली पसंद</footer>
+
+<script>
+let count=0;
+function enquire(name){count++;document.getElementById('count').textContent=count;const msg=`Namaste Mahi Traders, mujhe "${name}" ke baare mein price aur availability ki jankari chahiye.`;window.open('https://wa.me/918271605047?text='+encodeURIComponent(msg),'_blank')}
+function showCart(){alert(count?`आपने ${count} उत्पादों के लिए पूछताछ चुनी है। WhatsApp पर जानकारी लें।`:'अभी कोई उत्पाद नहीं चुना गया है।')}
+const input=document.getElementById('search'), cards=[...document.querySelectorAll('.product')], empty=document.getElementById('empty');
+function filter(cat){cards.forEach(c=>c.style.display=(cat==='all'||c.dataset.cat===cat)?'':'none');empty.style.display=cards.some(c=>c.style.display!=='none')?'none':'block'}
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');input.value='';filter(b.dataset.cat)});
+input.oninput=()=>{const q=input.value.toLowerCase().trim();cards.forEach(c=>c.style.display=c.dataset.name.toLowerCase().includes(q)||c.innerText.toLowerCase().includes(q)?'':'none');empty.style.display=cards.some(c=>c.style.display!=='none')?'none':'block'};
+</script>
+</body></html>
